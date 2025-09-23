@@ -47,7 +47,8 @@ import {
 	Base64URLGenerator,
 	GUIDGenerator,
 	KSUIDGenerator,
-	XIDGenerator
+	XIDGenerator,
+	CatchGenerator
 } from "./generators/index.js";
 
 export const default_generators: InstanceofGeneratorDefinition<any>[] = [
@@ -93,6 +94,7 @@ export const default_generators: InstanceofGeneratorDefinition<any>[] = [
 	UnionGenerator,
 	EnumGenerator,
 	DefaultGenerator,
+	CatchGenerator,
 	PromiseGenerator,
 	LazyGenerator,
 	ReadonlyGenerator,

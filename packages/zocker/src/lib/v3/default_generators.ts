@@ -28,7 +28,8 @@ import {
 	LazyGenerator,
 	BrandedGenerator,
 	IntersectionGenerator,
-	ReadonlyGenerator
+	ReadonlyGenerator,
+	CatchGenerator
 } from "./generators/index.js";
 
 export const default_generators: InstanceofGeneratorDefinition<any>[] = [
@@ -53,6 +54,7 @@ export const default_generators: InstanceofGeneratorDefinition<any>[] = [
 	NativeEnumGenerator,
 	EnumGenerator,
 	DefaultGenerator,
+	CatchGenerator,
 	DiscriminatedUnionGenerator,
 	PromiseGenerator,
 	LazyGenerator,
