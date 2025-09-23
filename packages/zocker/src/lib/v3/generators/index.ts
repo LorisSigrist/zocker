@@ -24,3 +24,4 @@ export { NullableGenerator } from "./nullable.js";
 export { StringGenerator } from "./string/index.js";
 export { IntersectionGenerator } from "./intersection/index.js";
 export { ReadonlyGenerator } from "./readonly.js";
+export { CatchGenerator } from "./catch.js";
