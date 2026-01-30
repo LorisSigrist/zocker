@@ -107,8 +107,8 @@ const merge_schema = (
 	) {
 		// only add entries that are in **both** enums
 		const shared = setIntersection(
-			new Set(Object.values(schema_1._zod.def.entries)),
-			new Set(Object.values(schema_2._zod.def.entries))
+			new Set(zCore.util.getEnumValues(schema_1._zod.def.entries)),
+			new Set(zCore.util.getEnumValues(schema_2._zod.def.entries)),
 		);
 
 		return z4.enum(Array.from(shared));
